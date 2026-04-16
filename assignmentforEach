@@ -1,0 +1,25 @@
+
+//Question 1
+
+const numbers = [2, 4, 6, 8, 10];
+
+numbers.forEach(function(number) {
+    return number * 2;
+})
+
+console.log(number);
+
+//Question 2
+
+const names = ["Esther", "John", "Ada", "Mike"];
+
+  names.forEach(function(user) {
+         return "Hello " + user + "!";
+  })
+ console.log(user);
+
+
+
+
+
+//Question 
